@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <!-- Dock Squircle Drop Shadow -->
+    <filter id="squircleShadow" x="-15%" y="-10%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5.5" flood-color="#0F172A" flood-opacity="0.22"/>
+    </filter>
+
+    <!-- Ceramic Squircle Background -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+
+    <!-- Squircle Inner Rim Highlight -->
+    <linearGradient id="rimGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#CBD5E1" stop-opacity="0.4"/>
+    </linearGradient>
+
+    <!-- Honeycomb 3D Cells Gradients -->
+    <!-- Top Cell (Lit from top-left) -->
+    <linearGradient id="hexTopGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE885"/>
+      <stop offset="50%" stop-color="#FFC83B"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+
+    <!-- Left Cell -->
+    <linearGradient id="hexLeftGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD659"/>
+      <stop offset="60%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+
+    <!-- Right Cell -->
+    <linearGradient id="hexRightGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="70%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+
+    <!-- Inner Golden Nectar Glow -->
+    <radialGradient id="nectarGlow" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#FFFBEB" stop-opacity="0.8"/>
+      <stop offset="60%" stop-color="#FDE68A" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.0"/>
+    </radialGradient>
+
+    <!-- Bee Colors -->
+    <linearGradient id="beeGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDE7"/>
+      <stop offset="25%" stop-color="#FFE082"/>
+      <stop offset="65%" stop-color="#FFCA28"/>
+      <stop offset="100%" stop-color="#FFA000"/>
+    </linearGradient>
+
+    <linearGradient id="beeDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#332417"/>
+      <stop offset="60%" stop-color="#1E160E"/>
+      <stop offset="100%" stop-color="#0F0B07"/>
+    </linearGradient>
+
+    <!-- Glass Wings with Cyan/Sky Shimmer -->
+    <linearGradient id="wingGradL" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.25"/>
+      <stop offset="45%" stop-color="#BAE6FD" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="wingGradR" x1="100%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.25"/>
+      <stop offset="45%" stop-color="#BAE6FD" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <!-- Shadows -->
+    <filter id="shadowHex" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4.5" stdDeviation="4.5" flood-color="#78350F" flood-opacity="0.28"/>
+    </filter>
+    <filter id="shadowBee" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#1E1B18" flood-opacity="0.32"/>
+    </filter>
+    <filter id="shadowWings" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2.5" stdDeviation="2.5" flood-color="#1E293B" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <!-- 1. Ceramic Squircle Base (full-bleed 128x128, aligned with dock icon set) -->
+  <rect x="0.5" y="0.5" width="127" height="127" rx="28.5" ry="28.5" fill="url(#bgGrad)"/>
+  <rect x="0.5" y="0.5" width="127" height="127" rx="28.5" ry="28.5" fill="none" stroke="url(#rimGrad)" stroke-width="1.2"/>
+
+  <!-- Artwork group: scaled from the original 112x112 safe area to the full 128x128 canvas -->
+  <g transform="matrix(1.142857,0,0,1.142857,-9.142857,-9.142857)">
+  <!-- Subtle Blueprint Hexagonal Grid (Very light file-system structure feel) -->
+  <g opacity="0.12" stroke="#64748B" stroke-width="1" fill="none">
+    <path d="M 22,34 L 32,28 L 42,34 L 42,46 L 32,52 L 22,46 Z"/>
+    <path d="M 86,34 L 96,28 L 106,34 L 106,46 L 96,52 L 86,46 Z"/>
+    <path d="M 22,76 L 32,70 L 42,76 L 42,88 L 32,94 L 22,88 Z"/>
+    <path d="M 86,76 L 96,70 L 106,76 L 106,88 L 96,94 L 86,88 Z"/>
+  </g>
+
+  <!-- 2. Honeycomb Storage Structure (The "Hive") -->
+  <g filter="url(#shadowHex)">
+    <!-- Top Center Cell -->
+    <polygon points="64,25 84,36.5 84,59.5 64,71 44,59.5 44,36.5" fill="url(#hexTopGrad)" stroke="#F59E0B" stroke-width="1.4" stroke-linejoin="round"/>
+    <polygon points="64,28 81,38 81,58 64,68 47,58 47,38" fill="url(#nectarGlow)"/>
+
+    <!-- Bottom Left Cell -->
+    <polygon points="44,60 64,71.5 64,94.5 44,106 24,94.5 24,71.5" fill="url(#hexLeftGrad)" stroke="#D97706" stroke-width="1.4" stroke-linejoin="round"/>
+    <polygon points="44,63 61,73 61,93 44,103 27,93 27,73" fill="url(#nectarGlow)"/>
+
+    <!-- Bottom Right Cell -->
+    <polygon points="84,60 104,71.5 104,94.5 84,106 64,94.5 64,71.5" fill="url(#hexRightGrad)" stroke="#D97706" stroke-width="1.4" stroke-linejoin="round"/>
+    <polygon points="84,63 101,73 101,93 84,103 67,93 67,73" fill="url(#nectarGlow)"/>
+
+    <!-- Honeycomb Wall Highlights (3D bevel edges) -->
+    <polyline points="44,36.5 64,25 84,36.5" fill="none" stroke="#FFFBEB" stroke-width="1.6" stroke-linecap="round" opacity="0.8"/>
+    <polyline points="24,71.5 44,60 64,71.5" fill="none" stroke="#FFFBEB" stroke-width="1.4" stroke-linecap="round" opacity="0.7"/>
+    <polyline points="64,71.5 84,60 104,71.5" fill="none" stroke="#FFFBEB" stroke-width="1.4" stroke-linecap="round" opacity="0.7"/>
+  </g>
+
+  <!-- 3. Elegant Modern Bee Floating in Front -->
+  <g filter="url(#shadowBee)">
+    <!-- Glass Wings -->
+    <g filter="url(#shadowWings)">
+      <!-- Left Upper Wing -->
+      <path d="M 60 54 C 45 27 22 23 18 36 C 16 45 34 61 57 60 Z" fill="url(#wingGradL)" stroke="#FFFFFF" stroke-width="1.4" stroke-linejoin="round"/>
+      <!-- Wing Strut / Vane Detail -->
+      <path d="M 52 55 C 41 38 28 35 25 41 C 24 47 37 56 49 57" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.8"/>
+
+      <!-- Right Upper Wing -->
+      <path d="M 68 54 C 83 27 106 23 110 36 C 112 45 94 61 71 60 Z" fill="url(#wingGradR)" stroke="#FFFFFF" stroke-width="1.4" stroke-linejoin="round"/>
+      <!-- Wing Strut / Vane Detail -->
+      <path d="M 76 55 C 87 38 100 35 103 41 C 104 47 91 56 79 57" fill="none" stroke="#FFFFFF" stroke-width="1" opacity="0.8"/>
+
+      <!-- Left Lower Wing -->
+      <path d="M 58 62 C 44 58 35 66 39 74 C 43 79 56 71 60 65 Z" fill="url(#wingGradL)" stroke="#FFFFFF" stroke-width="1" opacity="0.9"/>
+      <!-- Right Lower Wing -->
+      <path d="M 70 62 C 84 58 93 66 89 74 C 85 79 72 71 68 65 Z" fill="url(#wingGradR)" stroke="#FFFFFF" stroke-width="1" opacity="0.9"/>
+    </g>
+
+    <!-- Antennae -->
+    <path d="M 59 42 C 54 34 45 34 42 36" fill="none" stroke="url(#beeDark)" stroke-width="2.3" stroke-linecap="round"/>
+    <circle cx="42" cy="36" r="2.2" fill="#F59E0B"/>
+    
+    <path d="M 69 42 C 74 34 83 34 86 36" fill="none" stroke="url(#beeDark)" stroke-width="2.3" stroke-linecap="round"/>
+    <circle cx="86" cy="36" r="2.2" fill="#F59E0B"/>
+
+    <!-- Bee Head -->
+    <circle cx="64" cy="46" r="8.5" fill="url(#beeDark)"/>
+    
+    <!-- Eyes with Warm Honey Glow -->
+    <ellipse cx="60.5" cy="45.5" rx="2.4" ry="3.4" fill="#FBBF24"/>
+    <ellipse cx="67.5" cy="45.5" rx="2.4" ry="3.4" fill="#FBBF24"/>
+    <ellipse cx="60" cy="44.5" rx="1.2" ry="1.6" fill="#FFFFFF"/>
+    <ellipse cx="67" cy="44.5" rx="1.2" ry="1.6" fill="#FFFFFF"/>
+
+    <!-- Bee Body (Thorax + Abdomen) -->
+    <path d="M 64 52 C 51 52 50 66 52 75 C 55 85 64 94 64 94 C 64 94 73 85 76 75 C 78 66 77 52 64 52 Z" fill="url(#beeGold)"/>
+
+    <!-- Curved Obsidian Bands -->
+    <path d="M 52 62 Q 64 65.5 76 62 Q 76.5 66 75.5 69 Q 64 72.5 52.5 69 Q 51.5 66 52 62 Z" fill="url(#beeDark)"/>
+    <path d="M 54 72 Q 64 75.5 74 72 Q 72.5 78 70 81 Q 64 83.5 58 81 Q 55.5 78 54 72 Z" fill="url(#beeDark)"/>
+
+    <!-- Stinger -->
+    <path d="M 62.8 93 L 64 97 L 65.2 93 Z" fill="url(#beeDark)"/>
+
+    <!-- Body Specular Gloss Curve -->
+    <path d="M 58 54 Q 60 66 59 74" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" fill="none" opacity="0.7"/>
+  </g>
+  </g>
+</svg>

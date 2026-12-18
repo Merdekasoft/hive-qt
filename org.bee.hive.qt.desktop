@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Hive
+GenericName=File Manager
+Comment=Modern file manager built with Qt 6
+Exec=hive-qt %U
+Icon=hive-qt
+Terminal=false
+Categories=System;FileManager;
+MimeType=inode/directory;x-scheme-handler/trash;
+Keywords=files;manager;explorer;folder;
+StartupNotify=true

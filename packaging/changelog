@@ -1,0 +1,119 @@
+hive-qt (0.1.0-16) unstable; urgency=medium
+
+  * Simplify the Connect to Server dialog for SSH/SFTP with clearer labels,
+    placeholders, and contextual hints.
+
+ -- BEE <maintainer@bee.org>  Fri, 11 Dec 2026 00:00:00 +0000
+
+hive-qt (0.1.0-15) unstable; urgency=medium
+
+  * Use square opaque context menus and reduce item row spacing.
+
+ -- BEE <maintainer@bee.org>  Fri, 11 Dec 2026 00:00:00 +0000
+
+hive-qt (0.1.0-14) unstable; urgency=medium
+
+  * Tune rounded menu radius/padding to avoid double-rounded corner artifacts.
+
+ -- BEE <maintainer@bee.org>  Fri, 11 Dec 2026 00:00:00 +0000
+
+hive-qt (0.1.0-13) unstable; urgency=medium
+
+  * Restore rounded context menus with a custom antialiased translucent
+    background to avoid square-corner artifacts while keeping the menu
+    selection gray and full-width.
+
+ -- BEE <maintainer@bee.org>  Fri, 11 Dec 2026 00:00:00 +0000
+
+hive-qt (0.1.0-12) unstable; urgency=medium
+
+  * Add more horizontal padding to menu items so icons are not flush with
+    the menu edge.
+
+ -- BEE <maintainer@bee.org>  Fri, 11 Dec 2026 00:00:00 +0000
+
+hive-qt (0.1.0-11) unstable; urgency=medium
+
+  * Make right-click menu selection gray, square, and full menu width.
+
+ -- BEE <maintainer@bee.org>  Fri, 11 Dec 2026 00:00:00 +0000
+
+hive-qt (0.1.0-10) unstable; urgency=medium
+
+  * Fix "Open with": resolve default desktop applications correctly, fall
+    back to gtk-launch when needed, and show an error when launching fails.
+
+ -- BEE <maintainer@bee.org>  Fri, 11 Dec 2026 00:00:00 +0000
+
+hive-qt (0.1.0-9) unstable; urgency=medium
+
+  * Change active item selection color in file views and input fields from
+    accent blue to neutral gray.
+
+ -- BEE <maintainer@bee.org>  Fri, 11 Dec 2026 00:00:00 +0000
+
+hive-qt (0.1.0-8) unstable; urgency=medium
+
+  * Fix ugly right-click popup menus: use opaque, square popup styling to
+    avoid translucent rounded-corner artifacts, and polish sidebar/submenus
+    consistently.
+
+ -- BEE <maintainer@bee.org>  Fri, 11 Dec 2026 00:00:00 +0000
+
+hive-qt (0.1.0-7) unstable; urgency=medium
+
+  * Show a drag pixmap that follows the pointer when dragging files/folders,
+    including image/video thumbnails from the model decoration role. Multi-
+    selection shows a small stack with an item-count badge.
+
+ -- BEE <maintainer@bee.org>  Fri, 11 Dec 2026 00:00:00 +0000
+
+hive-qt (0.1.0-6) unstable; urgency=medium
+
+  * Fix Wayland global menu export: use the native org_kde_kwin_appmenu
+    protocol bound to the real wl_surface instead of registering a synthetic
+    X11 window ID with the AppMenu registrar. DBus menu export remains on the
+    session bus for KDE Plasma.
+  * Make the global-menu DBus export test platform-aware (Wayland checks the
+    exported DBusMenu object directly; X11 keeps the registrar check).
+
+ -- BEE <maintainer@bee.org>  Fri, 11 Dec 2026 00:00:00 +0000
+
+hive-qt (0.1.0-5) unstable; urgency=medium
+
+  * Load the Recent Files list asynchronously: reading the Activity Manager
+    database no longer blocks the UI (previously up to 5 s, repeated by the
+    5 s refresh timer). Add a regression test with a temporary database.
+
+ -- BEE <maintainer@bee.org>  Fri, 11 Dec 2026 00:00:00 +0000
+
+hive-qt (0.1.0-4) unstable; urgency=medium
+
+  * Work around a Qt Wayland crash when a drag ends: a QDrag could be deleted
+    by a deferred delete while the platform drag loop still referenced it.
+  * Give the frameless window buttons accessible names and tooltips, and
+    announce "Restore" while maximized.
+  * Fix the two long-standing GUI tests (multi-line icon labels and the
+    maximize button) and update the stale per-user desktop entry so trash:
+    links open Hive.
+
+ -- BEE <maintainer@bee.org>  Thu, 10 Dec 2026 00:00:00 +0000
+
+hive-qt (0.1.0-3) unstable; urgency=medium
+
+  * Fix X11 startup hang from synchronous global-menu registration: use a
+    plain QMenu with asynchronous DBus registration instead of QMenuBar.
+  * Add single-instance support: relaunching forwards the requested URL and
+    raises/focuses the existing window.
+  * X11 hardening: set window properties before mapping, opaque fallback
+    without a compositor, deferred multi-monitor centering, and startup
+    diagnostics via HIVE_DEBUG_STARTUP=1.
+
+ -- BEE <maintainer@bee.org>  Thu, 10 Dec 2026 00:00:00 +0000
+
+hive-qt (0.1.0-2) unstable; urgency=medium
+
+  * Add BeeRAR integration to file context menus (open, extract here,
+    extract to folder, add to archive) and the New submenu.
+
+ -- BEE <maintainer@bee.org>  Sun, 29 Nov 2026 00:00:00 +0000

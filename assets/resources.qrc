@@ -1,0 +1,35 @@
+<RCC>
+    <qresource prefix="/hive">
+        <file alias="hive.svg">hive.svg</file>
+        <file alias="deb.svg">deb.svg</file>
+        <file alias="arrow.svg">arrow.svg</file>
+        <file alias="folder-closed.svg">folder-closed.svg</file>
+        <file alias="folder-open.svg">folder-open.svg</file>
+        <file alias="folder-applications.svg">folder-applications.svg</file>
+        <file alias="folder-applications-open.svg">folder-applications-open.svg</file>
+        <file alias="folder-desktop.svg">folder-desktop.svg</file>
+        <file alias="folder-documents.svg">folder-documents.svg</file>
+        <file alias="folder-downloads.svg">folder-downloads.svg</file>
+        <file alias="folder-music.svg">folder-music.svg</file>
+        <file alias="folder-pictures.svg">folder-pictures.svg</file>
+        <file alias="folder-public.svg">folder-public.svg</file>
+        <file alias="folder-templates.svg">folder-templates.svg</file>
+        <file alias="folder-videos.svg">folder-videos.svg</file>
+        <file alias="folder-desktop.svg">folder-desktop.svg</file>
+        <file alias="folder-documents.svg">folder-documents.svg</file>
+        <file alias="folder-downloads.svg">folder-downloads.svg</file>
+        <file alias="folder-music.svg">folder-music.svg</file>
+        <file alias="folder-pictures.svg">folder-pictures.svg</file>
+        <file alias="folder-public.svg">folder-public.svg</file>
+        <file alias="folder-templates.svg">folder-templates.svg</file>
+        <file alias="folder-videos.svg">folder-videos.svg</file>
+        <file alias="folder-desktop.svg">folder-desktop.svg</file>
+        <file alias="folder-documents.svg">folder-documents.svg</file>
+        <file alias="folder-downloads.svg">folder-downloads.svg</file>
+        <file alias="folder-music.svg">folder-music.svg</file>
+        <file alias="folder-pictures.svg">folder-pictures.svg</file>
+        <file alias="folder-public.svg">folder-public.svg</file>
+        <file alias="folder-templates.svg">folder-templates.svg</file>
+        <file alias="folder-videos.svg">folder-videos.svg</file>
+    </qresource>
+</RCC>
